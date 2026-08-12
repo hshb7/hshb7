@@ -1,0 +1,41 @@
+<svg viewBox="0 0 960 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="chinedu ibeanu — I build software that has to do something in the real world.">
+  <!-- backdrop -->
+  <rect width="960" height="300" rx="16" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="959" height="299" rx="15.5" stroke="#30363d"/>
+
+  <!-- faint grid -->
+  <g stroke="#161b22" stroke-width="1">
+    <path d="M0 60H960 M0 120H960 M0 180H960 M0 240H960"/>
+    <path d="M120 0V300 M240 0V300 M360 0V300 M480 0V300 M600 0V300 M720 0V300 M840 0V300"/>
+  </g>
+
+  <!-- terminal window -->
+  <g>
+    <rect x="60" y="40" width="840" height="220" rx="12" fill="#010409"/>
+    <rect x="60.5" y="40.5" width="839" height="219" rx="11.5" stroke="#30363d"/>
+    <!-- title bar -->
+    <rect x="60" y="40" width="840" height="36" rx="12" fill="#161b22"/>
+    <rect x="60" y="64" width="840" height="12" fill="#161b22"/>
+    <circle cx="84" cy="58" r="6" fill="#f85149"/>
+    <circle cx="104" cy="58" r="6" fill="#d29922"/>
+    <circle cx="124" cy="58" r="6" fill="#3fb950"/>
+    <text x="480" y="63" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="13" fill="#8b949e">chinedu@earth: ~/real-world</text>
+  </g>
+
+  <!-- prompt lines -->
+  <g font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace">
+    <text x="92" y="118" font-size="15">
+      <tspan fill="#3fb950">➜</tspan>
+      <tspan fill="#58a6ff" dx="8">~</tspan>
+      <tspan fill="#8b949e" dx="8">whoami</tspan>
+    </text>
+    <text x="92" y="158" font-size="30" font-weight="bold" fill="#e6edf3">chinedu ibeanu</text>
+
+    <text x="92" y="196" font-size="15">
+      <tspan fill="#3fb950">➜</tspan>
+      <tspan fill="#58a6ff" dx="8">~</tspan>
+      <tspan fill="#8b949e" dx="8">cat mission.txt</tspan>
+    </text>
+    <text x="92" y="228" font-size="17" fill="#7ee787">I build software that has to do something in the real world.<tspan fill="#7ee787" dx="6">▌<animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+  </g>
+</svg>
