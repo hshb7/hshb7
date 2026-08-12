@@ -23,15 +23,15 @@ Most days, I am somewhere between an LLM tool call, a live phone call, and a mes
 
 ## `~/things-i-enjoy-building`
 
-**🤖 AI agents that finish the job.** Not just chat interfaces, but systems that retrieve information, call APIs, make decisions, update records, and know when to hand control back to a person.
+**AI agents that finish the job.** Not just chat interfaces, but systems that retrieve information, call APIs, make decisions, update records, and know when to hand control back to a person.
 
-**📞 Voice and telephony systems.** WebRTC, SIP, call routing, real-time state, human handoffs, and the strange edge cases that appear when software answers the phone.
+**Voice and telephony systems.** WebRTC, SIP, call routing, real-time state, human handoffs, and the strange edge cases that appear when software answers the phone.
 
-**🔬 Evaluation infrastructure.** I prefer experiments, traces, and failure analysis over deciding that a model "seems pretty good."
+**Evaluation infrastructure.** I prefer experiments, traces, and failure analysis over deciding that a model "seems pretty good."
 
-**📬 Distributed backends.** Queues, events, idempotency, retries, observability, and all the other things required to make unreliable computers behave reliably.
+**Distributed backends.** Queues, events, idempotency, retries, observability, and all the other things required to make unreliable computers behave reliably.
 
-**🛠️ Developer tools.** Good documentation, strong contracts, useful automation, and anything that saves another engineer from losing an afternoon.
+**Developer tools.** Good documentation, strong contracts, useful automation, and anything that saves another engineer from losing an afternoon.
 
 ## `~/toolbox`
 
